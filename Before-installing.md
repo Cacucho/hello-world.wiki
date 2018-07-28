@@ -1,3 +1,5 @@
+[Before installing](https://github.com/Cacucho/hello-world/wiki/)
+
 ## BEFORE INSTALLING 
 
 **_Offline MediaWiki Code Editor_** is an application to edit wiki code based on _MediaWiki_ markup language for those who want to make editions in the English Wikipedia without a previous knowledge of markup rules. 
