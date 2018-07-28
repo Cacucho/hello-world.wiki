@@ -1,4 +1,4 @@
-[Before installing](https://github.com/Cacucho/hello-world/wiki/)
+[Home](https://github.com/Cacucho/hello-world/wiki/)
 
 ## BEFORE INSTALLING 
 
