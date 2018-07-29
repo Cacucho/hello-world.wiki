@@ -1,5 +1,5 @@
 # Offline MediaWiki Code Editor  
-[Download help file (in Microsoft Compiled HTML format, 1.29 MB)](https://cacucho.github.io/codeditor/Editor.chm)
+_[Download help file (in Microsoft Compiled HTML format, 1.29 MB)](https://cacucho.github.io/codeditor/Editor.chm)_
 
 ### An offline solution for _Microsoft Access®_ users to generate _MediaWiki_ code to edit pages in _Wikipedia_. 
 
