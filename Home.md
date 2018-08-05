@@ -3,7 +3,7 @@ Download help file:
 
 * _[in CHM format, 1.29 MB](https://cacucho.github.io/codeditor/Editor.chm)_
 
-* _[in PDF format, 1.74 MB)](https://cacucho.github.io/codeditor/Editor.pdf)_
+* _[in PDF format, 1.74 MB](https://cacucho.github.io/codeditor/Editor.pdf)_
 
 #
 
