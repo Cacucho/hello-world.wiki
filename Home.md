@@ -3,8 +3,6 @@ Download help file:
 
 * _[in CHM format, 1.29 MB](https://cacucho.github.io/codeditor/Editor.chm)_
 
-* _[in PDF format, 1.74 MB](https://cacucho.github.io/codeditor/Editor.pdf)_
-
 #
 
 ### An offline solution for _Microsoft Access®_ users to generate _MediaWiki_ code to edit pages in _Wikipedia_. 
