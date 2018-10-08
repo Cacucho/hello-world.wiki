@@ -1,7 +1,8 @@
 # Offline MediaWiki Code Editor  
 Download help file:
 
-* _[in CHM format, 1.29 MB](https://cacucho.github.io/codeditor/Editor.chm)_
+* _[in CHM format, 2.08 MB](https://cacucho.github.io/codeditor/Editor.chm)_
+* _[in PDF format, 1.75 MB](https://cacucho.github.io/codeditor/Editor.pdf)_
 
 #
 
